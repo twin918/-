@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>뮤직뱅크 - AI 가사 생성기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 뮤직뱅크</h1>
+            <p>주제나 내용을 입력하면 AI가 가사와 노래 스타일을 추천해줍니다!</p>
+        </header>
+        <section class="api-key-section">
+            <label for="apiKeyInput">Gemini API 키</label>
+            <input type="password" id="apiKeyInput" placeholder="API 키를 입력하세요...">
+            <button id="saveApiKeyBtn">저장</button>
+            <span id="apiKeySavedMsg" style="display:none;">저장됨!</span>
+        </section>
+        <section class="lyrics-form-section">
+            <label for="promptInput">가사에 반영할 주제/내용</label>
+            <textarea id="promptInput" rows="4" placeholder="예: 여름밤, 첫사랑, 이별, 희망 등"></textarea>
+            <button id="generateBtn">가사 생성</button>
+        </section>
+        <section class="result-section" id="resultSection" style="display:none;">
+            <h2>🎤 SUNO AI용 가사 & 스타일</h2>
+            <pre id="lyricsOutput"></pre>
+            <button id="copyBtn">복사하기</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
